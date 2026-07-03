@@ -1,0 +1,5 @@
+Rocket ="falcon 9"  
+planet="mars"
+fuel=" Liquid Oxygen "    
+astronaut="Nei_Armstrong"  
+Satellite="Hubble"                            
